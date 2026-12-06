@@ -4,7 +4,10 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.6] - 2026-12-06
+
+### Security
+- Dependencies: the lockfile now pins `cross-spawn` 7.1.2 (was 7.0.6), so `npm ci` followed by `npm audit` reports 0 vulnerabilities.
 
 ## [0.1.5] - 2026-11-23
 
@@ -51,7 +54,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `--lang en|ko`, `LISTCHANGE_PROBE_LANG`, then `LC_ALL`/`LC_MESSAGES`/`LANG`.
 - `examples/dispatcher-server.ts`: fixed-dispatcher workaround for clients that ignore `list_changed`.
 
-[Unreleased]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LeeGyeongPil/listchange-probe/compare/v0.1.2...v0.1.3
